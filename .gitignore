@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+
+# Build and test output
+build/
+build-check/
+coverage/
+
+# Logs and temporary output
+*.log
+npm-debug.log*
+headers.txt
+server/scripts/output/
+*.csv
+*.sql
+!server/config/schema.sql
+!server/config/migration_ticket_system.sql
+*.sql.gz
+*.dump
+*.pem
+*.key
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+{
+  "name": "dt-system-server",
+  "version": "1.0.0",
+  "description": "Drug Testing Queue Management System - Backend",
+  "main": "index.js",
+  "scripts": {
+    "seed:presentation": "node scripts/seedPresentationData.js",
+    "seed:presentation:reset": "node scripts/seedPresentationData.js --reset",
+    "start": "node index.js",
+    "build:client": "cd ../client && npm install && npm run build",
+    "dev": "nodemon index.js",
+    "test:e2e": "node scripts/e2e-smoke.js",
+    "backfill:tickets": "node scripts/backfillTickets.js",
+    "seed:demo": "node scripts/seedDemoData.js",
+    "seed:demo:reset": "node scripts/seedDemoData.js --reset",
+    "sensitivity:test": "node scripts/sensitivityTest.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.6.2",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.6.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

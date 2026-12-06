@@ -1,0 +1,14 @@
+{
+  "name": "dt-system",
+  "version": "1.0.0",
+  "description": "ICCT Cainta Drug Testing Queue Management System",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.1"
+  }
+}

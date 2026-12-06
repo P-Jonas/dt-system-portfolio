@@ -1,0 +1,133 @@
+.staff-desk {
+  margin-bottom: 1.75rem;
+}
+
+.staff-refresh,
+.staff-service-row,
+.staff-service-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.staff-refresh,
+.staff-service-row {
+  justify-content: space-between;
+}
+
+.staff-refresh {
+  margin-bottom: 1rem;
+}
+
+.staff-refresh p,
+.staff-service-row p,
+.staff-service-grid section > p,
+.staff-pending > p {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.staff-desk .alert {
+  margin-bottom: 1rem;
+}
+
+.staff-service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 1rem;
+}
+
+.staff-service-grid section {
+  min-width: 0;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.staff-desk h2,
+.staff-full-queue h2 {
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+.staff-service-grid section > p,
+.staff-pending > p {
+  margin-top: 0.5rem;
+}
+
+.staff-desk ul {
+  list-style: none;
+}
+
+.staff-service-row {
+  padding-block: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.staff-service-row + .staff-service-row,
+.staff-pending .staff-service-row {
+  border-top: 1px solid var(--border);
+}
+
+.staff-service-actions {
+  gap: 0.5rem;
+}
+
+.staff-desk .btn {
+  min-height: 44px;
+}
+
+.staff-desk .btn-success {
+  background: #087a55;
+}
+
+.staff-desk .btn-success:hover:not(:disabled) {
+  background: #065f46;
+}
+
+.staff-pending {
+  margin-top: 1.25rem;
+}
+
+.staff-pending ul {
+  margin-top: 0.5rem;
+}
+
+.staff-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  border-block: 1px solid var(--border);
+  padding-block: 0.75rem;
+  margin-top: 1.25rem;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.staff-counts div {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.staff-counts dd {
+  color: var(--text-primary);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.staff-full-queue .card-header {
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.staff-full-queue .tabs {
+  flex-wrap: wrap;
+}
+
+.staff-desk button:focus-visible,
+.staff-full-queue button:focus-visible {
+  outline: 2px solid var(--primary-dark);
+  outline-offset: 2px;
+}
